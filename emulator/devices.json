@@ -1,0 +1,13 @@
+{
+  "api_url": "http://localhost:8080",
+  "api_key": "local-key",
+  "run_seconds": 300,
+  "report_every": 10,
+  "spike_chance": 0.01,
+  "devices": [
+    {"id": "kyiv-temp-1", "type": "temperature", "every_ms": 50, "location": {"lat": 50.4501, "lon": 30.5234}},
+    {"id": "kyiv-hum-1", "type": "humidity", "every_ms": 70, "location": {"lat": 50.4547, "lon": 30.5238}},
+    {"id": "kyiv-light-1", "type": "illuminance", "every_ms": 100, "location": {"lat": 50.4433, "lon": 30.5216}},
+    {"id": "kyiv-cam-1", "type": "camera", "every_s": 15, "location": {"lat": 50.4505, "lon": 30.5245}}
+  ]
+}
