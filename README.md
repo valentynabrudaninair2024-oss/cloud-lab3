@@ -54,7 +54,6 @@ flowchart LR
 | `terraform/` | Уся інфраструктура: `api.tf`, `queue.tf`, `functions.tf`, `storage.tf`, `alarms.tf` |
 | `emulator/` | Емулятор датчиків, `Dockerfile`, локальна заглушка API `mock_api.py` |
 | `tests/` | Юніт-тести правил і допоміжних функцій |
-| `docs/REPORT.md` | Звіт по завданнях лабораторної |
 
 ## Розгортання (Windows, PowerShell)
 
